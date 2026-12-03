@@ -6,7 +6,7 @@ Waarom hoofdletters? HARMONIE is niet slechts een concept maar een "concept van 
 
 In de gangbare westerse muziek is het werken met samenklanken een van de meest karakteristieke kenmerken. 
 We kunnen dat de **harmonische** dimensie van muziek noemen. Die harmonische dimensie speelt bij zowel homofone als polyfonie muziek, bij zowel harmonieleer als contrapunt een belangrijke rol. 
-Door de eeuwen heen zijn daarbij verschillende benaderingen gebruikt. De betekenis van de term **harmonie** die daarbij gebruikt wordt gaat terug op het griekse begrip _harmonia_, dat destijds primair rekenkundige en filosofische connotaties had. Vanaf de zeventiende eeuw tot op de dag van vandaag is de zogenaamde drieklank-gebaseerde muziek (triad-based music) overheersend. De [[HARMONIELEER]]  ontwikkelde zich tot een aparte theoretisch-praktische discipline. Datzelfde geldt voor het [[CONTRAPUNT]], dat twee benaderingen kent:
+Door de eeuwen heen zijn daarbij verschillende benaderingen gebruikt. De betekenis van de term **harmonie** die daarbij gebruikt wordt gaat terug op het griekse begrip αρμονια, dat destijds primair rekenkundige en filosofische connotaties had. Vanaf de zeventiende eeuw tot op de dag van vandaag is de zogenaamde drieklank-gebaseerde muziek (triad-based music) overheersend. De [[HARMONIELEER]]  ontwikkelde zich tot een aparte theoretisch-praktische discipline. Datzelfde geldt voor het [[CONTRAPUNT]], dat twee benaderingen kent:
 1. modaal of streng contrapunt [[Modaal contrapunt]]
 2. harmonisch of tonaal contrapunt [[Harmonisch contrapunt]]
 

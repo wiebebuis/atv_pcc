@@ -13,7 +13,7 @@
  
  De achterliggende **denkwijze** is dus: akkoorden bouwen **_op_** een bastoon en deze correct verbinden met inbegrip van gewenste stemvoeringsaspecten zoals de genoemde "lijntjes". 
  
- Continuo-notatie staat in de geschiedenis aanvankelijk los van het onderscheid tussen bastoon en grondtoon, grondligging en omkering (!).
+ Continuo-notatie staat in de geschiedenis aanvankelijk los van het onderscheid tussen bastoon en grondtoon, grondligging en omkering (!). En staat tevens los van het denken in trappen, trappenvolgordes en harmonische functies, zoals dat gebeurt in de "klassieke harmonieleer".
 
 Zie ook: [[HARMONIE]]
 
